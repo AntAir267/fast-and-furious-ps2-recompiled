@@ -1,0 +1,16 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "The Fast and the Furious",
+  "system": "PlayStation 2",
+  "type": "recomp",
+  "original": { "revision": "USA, SLUS_214.49", "sha256": "8ccd621cf9a4349e984f0d93a3350f06cccd5aa24eb63e245ecf3f708478b8a2" },
+  "project": "The Fast and the Furious (PS2): Recompiled",
+  "status": "parked",
+  "started": "2026-11-06",
+  "targets": ["Linux"],
+  "toolchain": "AntStation",
+  "approach": "Static recompilation of the PS2 program to C with the AntStation Toolkit's PS2 layer (EE translator, translated VU1 programs, the game's own IOP modules on an IOP core, a software GS presented through Vulkan); the translation is made on the player's computer from their own disc",
+  "maintainers": [{ "name": "AntAir267", "link": "https://github.com/AntAir267" }],
+  "help": ["A GPU renderer for the GS (the race runs at about 1.5 frames/s)", "Sound and movies", "Playing it with a real controller"],
+  "notes": "Parked starter work: boots to the title, saves a profile, plays the attract demo and drives the first Career race from a scripted controller, far below full speed. Not maintained right now."
+}

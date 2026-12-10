@@ -5,7 +5,7 @@
   "type": "recomp",
   "original": { "revision": "USA, SLUS_214.49", "sha256": "8ccd621cf9a4349e984f0d93a3350f06cccd5aa24eb63e245ecf3f708478b8a2" },
   "project": "The Fast and the Furious (PS2): Recompiled",
-  "status": "parked",
+  "status": "paused",
   "started": "2026-11-06",
   "targets": ["Linux"],
   "toolchain": "AntStation",
